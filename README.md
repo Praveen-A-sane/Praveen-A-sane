@@ -22,8 +22,8 @@ I'm an aspiring AI/ML Engineer interested in building practical AI-powered solut
 - MediFlow — AI-powered healthcare ecosystem (in development)
 
 ### 📫 Connect With Me
-- LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
-- GitHub: [My GitHub](YOUR_GITHUB_URL)
+- LinkedIn: https://www.linkedin.com/in/praveen-a-2ba597457
+- GitHub: https://github.com/Praveen-A-sane
 
 ---
 *Learning, building and improving every day.*
